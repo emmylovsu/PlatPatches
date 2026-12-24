@@ -76,8 +76,8 @@
 
 .org ${hex32(visualTierAddress)}
   push {r2,lr}
-  cmp r1,5
-  bne @@store_tier
+;  cmp r1,5
+;  bne @@store_tier
   mov r2,r0
   add r2,0xA0
   ldr r2,[r2,4]
