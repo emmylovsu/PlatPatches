@@ -73,10 +73,10 @@
   ];
 
   const ACTION_PATCHES = [
-    [0x0205fe22, "0c 24", "10 24", "walk base action"],
-    [0x0205fe3e, "58 24", "14 24", "run base action"],
-    [0x0205ff92, "0c 27", "10 27", "Distortion World walk base action"],
-    [0x0205ffb0, "58 27", "14 27", "Distortion World run base action"],
+    [0x0205fe22, "0c 24", "4c 24", "walk base action"],
+    [0x0205fe3e, "58 24", "50 24", "run base action"],
+    [0x0205ff92, "0c 27", "4c 27", "Distortion World walk base action"],
+    [0x0205ffb0, "58 27", "50 27", "Distortion World run base action"],
     [0x020603c0, "01 21", "03 21", "bicycle acceleration increment"],
   ];
 
