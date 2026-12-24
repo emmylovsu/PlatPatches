@@ -49,13 +49,13 @@
   mov r7,r3
   cmp r7,5
   bne @@dispatch_vanilla
-  cmp r6,0x14
+  cmp r6,0x50
   bcc @@dispatch_vanilla
-  cmp r6,0x17
+  cmp r6,0x53
   bhi @@dispatch_vanilla
   mov r0,r4
   mov r1,r6
-  add r1,0x44
+  add r1,0x08
   mov r2,r7
   ldr r3,=${hex32(playerAvatarSetActionAddress | 1)}
   blx r3
@@ -81,9 +81,9 @@
   mov r2,r0
   add r2,0xA0
   ldr r2,[r2,4]
-  cmp r2,0x14
+  cmp r2,0x50
   bcc @@store_tier
-  cmp r2,0x17
+  cmp r2,0x53
   bhi @@store_tier
   ldr r2,[r0,0x10]
   cmp r2,0
@@ -112,9 +112,9 @@
   mov r7,r3
   add r0,0xA0
   ldr r0,[r0,4]
-  cmp r0,0x14
+  cmp r0,0x50
   bcc @@vanilla
-  cmp r0,0x17
+  cmp r0,0x53
   bhi @@vanilla
   ldr r0,[r4,0x10]
   cmp r0,0
